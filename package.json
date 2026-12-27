@@ -1,0 +1,13 @@
+{
+  "name": "kazoeruo",
+  "private": true,
+  "type": "module",
+  "description": "幼児向けの数を数えるゲーム",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test test/logic.test.mjs",
+    "test:play": "node test/play.mjs",
+    "voice": "node tools/make-voice.mjs"
+  },
+  "engines": { "node": ">=22" }
+}

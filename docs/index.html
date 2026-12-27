@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>かぞえるお</title>
+<meta name="description" content="車や恐竜やロボットといっしょに、数をかぞえるのが楽しくなる幼児向けゲーム">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#5ec3f5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="かぞえるお">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="preload" href="fonts/kazoeruo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-screen="title">
+<div id="back" aria-hidden="true"><i class="sun"></i><i class="cloud a"></i><i class="cloud b"></i><i class="cloud c"></i><i class="hill far"></i><i class="hill near"></i><i class="ground"></i></div>
+<div id="stage"><noscript>JavaScriptを オンにしてください</noscript></div>
+<div id="party" aria-hidden="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<dialog id="about">
+  <h2>おうちの方へ</h2>
+  <p>「かぞえるお」は、数をかぞえる楽しさを知り、かんたんな足し算にふれるためのゲームです。</p>
+  <ul>
+    <li>まちがえても減点はありません。いっしょに数えなおして、もう一度えらべます。</li>
+    <li>画面の絵は、どのモードでもタッチすると声に出して数えられます。</li>
+    <li>右上のスピーカーのボタンで、問題をもう一度聞けます。</li>
+    <li>ホーム画面に追加すると、アプリのように全画面で遊べて、通信がなくても動きます。</li>
+    <li>広告も課金もなく、情報を集めたり送ったりしません。</li>
+  </ul>
+  <p class="credit">音声：VOICEVOX:ずんだもん<br>書体：Zen Maru Gothic（SIL Open Font License 1.1）</p>
+  <button class="close">とじる</button>
+</dialog>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
