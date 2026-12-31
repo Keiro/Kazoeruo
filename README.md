@@ -24,6 +24,19 @@ Node.js 22 以上が必要です。追加のインストールはありません
 npm start        # http://localhost:8080 （同じWi-Fiのスマホ用のアドレスも表示）
 ```
 
+## Fire タブレットのアプリにする
+
+`docs/` の中身をそのまま入れた Android アプリ（Fire OS 7 / Android 9 以上）を作ります。通信はせず、許可も何も求めません。
+JDK と Android SDK（build-tools・platforms・platform-tools）が必要です。
+
+```sh
+npm run apk              # dist/kazoeruo.apk を作る
+npm run apk -- install   # 作って、USBでつないだ端末に入れる（端末のUSBデバッグをオンに）
+```
+
+- アプリの部分は `android/`、作る手順は `tools/make-apk.mjs`。ゲームを変えたら、もう一度入れ直せば上書きされます。
+- 署名には `~/.android/debug.keystore` を使います。別の鍵で作ると上書きできず、いちど消してから入れ直すことになります。
+
 ## 開発
 
 - `docs/` がゲーム本体。ビルドはなく、このフォルダをそのまま置けば動きます。

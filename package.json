@@ -7,7 +7,8 @@
     "start": "node tools/serve.mjs",
     "test": "node --test test/logic.test.mjs",
     "test:play": "node test/play.mjs",
-    "voice": "node tools/make-voice.mjs"
+    "voice": "node tools/make-voice.mjs",
+    "apk": "node tools/make-apk.mjs"
   },
   "engines": { "node": ">=22" }
 }
